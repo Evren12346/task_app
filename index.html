@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Note App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="app-header">
+            <h1>Task Notes</h1>
+            <div class="header-actions">
+                <button id="export-btn" class="action-btn" title="Export tasks to a text file">⬇ Export</button>
+                <button id="clear-completed-btn" class="action-btn danger-btn" title="Remove all completed tasks">✕ Clear Done</button>
+            </div>
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-section">
+            <div class="progress-bar">
+                <div id="progress-bar-fill" class="progress-bar-fill"></div>
+            </div>
+            <span id="progress-text" class="progress-text">0 / 0 complete</span>
+        </div>
+
+        <!-- Search -->
+        <div class="search-wrap">
+            <input type="text" id="search-input" placeholder="🔍  Search tasks…  (Ctrl+F)">
+            <button id="clear-search" class="clear-search-btn" title="Clear search">✕</button>
+        </div>
+
+        <!-- Status filter -->
+        <div class="filter-bar">
+            <span class="bar-label">Show:</span>
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="today">Today</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <!-- Category filter -->
+        <div class="cat-bar">
+            <span class="bar-label">Category:</span>
+            <button class="cat-btn active" data-cat="all">All</button>
+            <button class="cat-btn" data-cat="work">Work</button>
+            <button class="cat-btn" data-cat="personal">Personal</button>
+            <button class="cat-btn" data-cat="shopping">Shopping</button>
+            <button class="cat-btn" data-cat="health">Health</button>
+            <button class="cat-btn" data-cat="other">Other</button>
+        </div>
+
+        <!-- Sort -->
+        <div class="sort-bar">
+            <label for="sort-select">Sort by:</label>
+            <select id="sort-select">
+                <option value="default">Default</option>
+                <option value="priority">Priority</option>
+                <option value="dueDate">Due Date</option>
+            </select>
+        </div>
+
+        <!-- Add task form -->
+        <div class="add-task">
+            <input type="text" id="new-task-input" placeholder="New task…  (Ctrl+N or Enter)">
+            <select id="priority-select" title="Priority">
+                <option value="high">🔴 High</option>
+                <option value="medium" selected>🟡 Med</option>
+                <option value="low">🟢 Low</option>
+            </select>
+            <select id="category-select" title="Category">
+                <option value="work">Work</option>
+                <option value="personal" selected>Personal</option>
+                <option value="shopping">Shopping</option>
+                <option value="health">Health</option>
+                <option value="other">Other</option>
+            </select>
+            <button id="add-task-btn">Add</button>
+        </div>
+
+        <div id="task-list"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

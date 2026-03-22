@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Task Note App
+Comment=Minimalistic task management app
+Exec=/home/evren-bartlett/Documents/task_app/launch.sh
+Icon=/home/evren-bartlett/Documents/task_app/icon.png
+Terminal=false
+Categories=Utility;
