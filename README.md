@@ -13,15 +13,28 @@ A minimalistic task management app with a dark, modern aesthetic where you can c
 - Delete tasks
 - Data persists in browser's local storage
 
-## How to Run
+## Standard Run (Local Workspace)
 
-### As Desktop App (Recommended)
-1. Double-click the `TaskNote.desktop` file on your desktop
-2. Or run `./launch.sh` from the task_app directory
+From this folder:
 
-### As Web App
-1. Run `python3 -m http.server 8000` in the task_app directory
-2. Open http://localhost:8000 in your browser
+```bash
+npm install
+./launch.sh
+```
+
+Manual desktop launch equivalent:
+
+```bash
+npm run desktop
+```
+
+## Browser Fallback
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000 in your browser.
 
 ## Requirements
 - Node.js (for desktop version)
